@@ -1,4 +1,5 @@
 # docker-compose.yml
+> 배포용 ec2 인스턴스에 위치한다.
 ```yaml
 version: '2'
 
