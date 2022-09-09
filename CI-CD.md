@@ -44,7 +44,8 @@ steps:
       script: |
         sh /home/ubuntu/actions-runner/deploy.sh
 ```
-배포용 ec2를 runner로 설정하여 실행하였다.
+배포용 ec2를 runner로 설정하여 실행하였다.  
+(Setting - Actions - Runners - New self-hosted runner 과정을 거쳐 생성)
 
 ## AWS EC2에 설정해둔 파일들
 
