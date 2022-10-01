@@ -24,3 +24,46 @@ NAVER_API_CLIENT_ID=
 NAVER_API_CLIENT_SECRET=
 NAVER_CLOVA_SUMMARY_REQUEST_URL=https://naveropenapi.apigw.ntruss.com/text-summary/v1/summarize
 ```
+
+### test를 위한 환경변수
+> <rootDir>/.jest/envFile.ts
+```
+process.env.NAVER_API_CLIENT_ID = '';
+process.env.NAVER_API_CLIENT_SECRET =
+  '';
+process.env.NAVER_CLOVA_SUMMARY_REQUEST_URL =
+  'https://naveropenapi.apigw.ntruss.com/text-summary/v1/summarize';
+
+```
+
+> jest 설정 on package.json
+```
+"jest": {
+    "moduleNameMapper": {
+      "^src/(.*)$": "<rootDir>/$1"
+    },
+    "moduleFileExtensions": [
+      "js",
+      "json",
+      "ts"
+    ],
+    "rootDir": "src",
+    "testRegex": ".*\\.spec\\.ts$",
+    "transform": {
+      "^.+\\.(t|j)s$": "ts-jest"
+    },
+    "collectCoverageFrom": [
+      "**/*.(t|j)s"
+    ],
+    "coverageDirectory": "../coverage",
+    "testEnvironment": "node",
+    "coveragePathIgnorePatterns": [
+      "node_modules",
+      ".entity.ts",
+      ".constants.ts"
+    ],
+    "setupFiles": [
+      "<rootDir>/.jest/envFile.ts"
+    ]
+  }
+```
