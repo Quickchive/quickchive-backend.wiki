@@ -33,7 +33,14 @@ process.env.NAVER_API_CLIENT_SECRET =
   '';
 process.env.NAVER_CLOVA_SUMMARY_REQUEST_URL =
   'https://naveropenapi.apigw.ntruss.com/text-summary/v1/summarize';
-
+process.env.MAILGUN_API_KEY =
+  '';
+process.env.MAILGUN_DOMAIN_NAME = 'hou27.shop';
+process.env.MAILGUN_TEMPLATE_NAME_FOR_VERIFY_EMAIL = 'verify-email-for-prod';
+process.env.MAILGUN_TEMPLATE_NAME_FOR_RESET_PASSWORD =
+  'reset-password-for-prod';
+process.env.MAILGUN_TEMPLATE_NAME_FOR_NOTIFICATION =
+  'deadline-notification-for-prod';
 ```
 
 > jest 설정 on package.json
