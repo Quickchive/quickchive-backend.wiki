@@ -37,6 +37,6 @@
 
 None
 
-## :no_entry_sign: Removed
+## 🚫 Removed
 
 None
